@@ -818,8 +818,8 @@ function renderProjects() {
                         <div class="folder-icon"><i class="fa-solid fa-folder-open"></i></div>
                         <div class="card-actions">
                             <span class="card-action-btn" title="자세히 보기"><i class="fa-solid fa-expand"></i></span>
-                            <a href="https://github.com/webizsmart/${repo.name}" target="_blank" class="card-action-btn" title="GitHub 바로가기" onclick="event.stopPropagation();">
-                                <i class="fa-brands fa-github"></i>
+                            <a href="https://webizsmart.github.io/${repo.name}/" target="_blank" class="card-action-btn" title="라이브 사이트 바로가기" onclick="event.stopPropagation();">
+                                <i class="fa-solid fa-globe"></i>
                             </a>
                         </div>
                     </div>
@@ -1134,7 +1134,7 @@ function openProjectModal(index) {
     modalFutureFeaturesList.innerHTML = featuresHTML;
 
     // Link URL update
-    modalRepoLink.href = `https://github.com/webizsmart/${repo.name}`;
+    modalRepoLink.href = `https://webizsmart.github.io/${repo.name}/`;
     
     // Display Modal
     projectModal.classList.remove("hidden");
