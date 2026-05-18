@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webizsmart | AI & Smart Web Developer Biography</title>
+    <meta name="description" content="웨비즈스마트(webizsmart)의 혁신적인 40가지 Web 및 AI 프로젝트 포트폴리오를 한눈에 볼 수 있는 프리미엄 인터랙티브 바이오그래피 플랫폼입니다.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-purple">
+
+    <!-- Custom Cursor Glow Effect -->
+    <div class="cursor-glow" id="js-cursor-glow"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo-area" id="logo-btn">
+                <span class="logo-icon"><i class="fa-solid fa-cubes"></i></span>
+                <span class="logo-text">webiz<span>smart</span></span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active"><i class="fa-solid fa-home"></i> 홈</a>
+                <a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> 바이오</a>
+                <a href="#contributions" class="nav-item"><i class="fa-solid fa-chart-line"></i> 기여도</a>
+                <a href="#projects" class="nav-item"><i class="fa-solid fa-folder-open"></i> 프로젝트 Hub</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme/Accent Color Customizer Dropdown -->
+                <div class="theme-customizer">
+                    <button class="customizer-btn" id="theme-menu-btn" title="테마 색상 변경">
+                        <i class="fa-solid fa-palette"></i>
+                    </button>
+                    <div class="theme-dropdown" id="theme-dropdown-menu">
+                        <p class="dropdown-title">테마 악센트 선택</p>
+                        <button class="theme-opt opt-purple active" data-theme="purple" title="네온 퍼플">
+                            <span class="color-dot"></span> 네온 퍼플
+                        </button>
+                        <button class="theme-opt opt-blue" data-theme="blue" title="사이버 블루">
+                            <span class="color-dot"></span> 사이버 블루
+                        </button>
+                        <button class="theme-opt opt-emerald" data-theme="emerald" title="스마트 에메랄드">
+                            <span class="color-dot"></span> 스마트 에메랄드
+                        </button>
+                        <button class="theme-opt opt-rose" data-theme="rose" title="코스믹 로즈">
+                            <span class="color-dot"></span> 코스믹 로즈
+                        </button>
+                    </div>
+                </div>
+                
+                <a href="https://github.com/webizsmart" target="_blank" class="github-btn" id="header-github-link">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-bg-grid"></div>
+            <div class="hero-container">
+                <div class="hero-main-card">
+                    <!-- Brand Banner -->
+                    <div class="hero-banner-wrapper">
+                        <img src="assets/images/webizsmart_brand_banner.png" alt="webizsmart Brand AI and Web Development Cover Banner" class="hero-banner-img" id="hero-banner-image">
+                        <div class="banner-overlay"></div>
+                    </div>
+                    
+                    <div class="hero-profile-content">
+                        <!-- Profile Card Left -->
+                        <div class="profile-meta-card">
+                            <div class="profile-avatar-wrapper">
+                                <div class="avatar-ring"></div>
+                                <div class="profile-avatar">
+                                    <i class="fa-solid fa-code-branch"></i>
+                                </div>
+                            </div>
+                            <h1 class="profile-name">webizsmart</h1>
+                            <p class="profile-tagline">Web &amp; Biz Smart AI Architect</p>
+                            
+                            <div class="profile-badges">
+                                <span class="badge badge-accent"><i class="fa-solid fa-brain"></i> AI 융합</span>
+                                <span class="badge badge-tech"><i class="fa-solid fa-terminal"></i> Full-Stack</span>
+                                <span class="badge badge-success"><i class="fa-solid fa-rocket"></i> 40 Repos</span>
+                            </div>
+                            
+                            <div class="profile-socials">
+                                <a href="https://github.com/webizsmart" target="_blank" title="GitHub 프로필"><i class="fa-brands fa-github"></i></a>
+                                <a href="mailto:ictact@naver.com" title="이메일 문의"><i class="fa-solid fa-envelope"></i></a>
+                                <a href="#projects" title="프로젝트 탐색"><i class="fa-solid fa-compass"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Bio Pitch Right -->
+                        <div class="profile-pitch-area">
+                            <h2 class="pitch-title">디지털 혁신을 이끄는 Smart Web &amp; AI 개발자</h2>
+                            <p class="pitch-text">
+                                <strong>webizsmart</strong>는 웹 기술(Web), 비즈니스 전략(Biz), 그리고 스마트 인공지능(Smart)의 시너지를 창출하는 전문 개발자입니다. 
+                                프론트엔드 기초부터 분산 인증(DID), 모바일 사운드 가젯, 비즈니스 솔루션, 그리고 딥러닝과 대형 언어 모델(LLM)을 결합한 에듀테크 플랫폼에 이르기까지 
+                                <strong>총 40여 개의 오픈소스 프로젝트</strong>를 통해 폭넓은 기술 스펙트럼과 실전 가치를 입증해 왔습니다.
+                            </p>
+                            
+                            <!-- Key Stats -->
+                            <div class="stats-row">
+                                <div class="stat-card">
+                                    <span class="stat-number">40</span>
+                                    <span class="stat-label">GitHub 저장소</span>
+                                </div>
+                                <div class="stat-card">
+                                    <span class="stat-number">4+</span>
+                                    <span class="stat-label">전문 도메인</span>
+                                </div>
+                                <div class="stat-card">
+                                    <span class="stat-number">100%</span>
+                                    <span class="stat-label">실전 가치 구현</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biography & Timeline Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-signature"></i> webizsmart's Story</h2>
+                    <p class="section-subtitle">아이디어가 현실이 되기까지의 혁신 타임라인</p>
+                </div>
+                
+                <div class="about-grid">
+                    <!-- Text Bio Card -->
+                    <div class="bio-card glass-panel">
+                        <h3 class="card-heading"><i class="fa-solid fa-circle-info"></i> Brand Core</h3>
+                        <p class="bio-paragraph">
+                            <strong>웨비즈스마트(webizsmart)</strong>는 단순한 코딩을 넘어, 일상생활의 불편함을 해소하고 비즈니스 효율을 극대화하는 <strong>스마트 솔루션</strong>을 설계합니다.
+                        </p>
+                        <p class="bio-paragraph">
+                            최근에는 <strong>SafeDeal(더치트)</strong> 프로젝트를 주도하며 중고거래 사기 피해를 예방하는 스마트 통합 플랫폼을 구축하는 데 집중하고 있으며, 
+                            시니어 세대를 위한 실전 인공지능 교육(<strong>aiseniar</strong>, <strong>ai50</strong>)과 
+                            전통 지혜를 현대 에듀테크에 융합한 <strong>k-seodang</strong> 프로젝트 등 사회적 가치를 더하는 소프트웨어를 적극 개발하고 있습니다.
+                        </p>
+                        
+                        <div class="skill-tags-group">
+                            <span class="skill-pill"><i class="fa-brands fa-html5"></i> Semantic Web</span>
+                            <span class="skill-pill"><i class="fa-brands fa-css3-alt"></i> Premium Layouts</span>
+                            <span class="skill-pill"><i class="fa-brands fa-js"></i> Interactive JS</span>
+                            <span class="skill-pill"><i class="fa-solid fa-cubes"></i> Smart API</span>
+                            <span class="skill-pill"><i class="fa-solid fa-brain"></i> Prompt Engineering</span>
+                            <span class="skill-pill"><i class="fa-solid fa-shield-halved"></i> Security &amp; DID</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Area -->
+                    <div class="timeline-card glass-panel">
+                        <h3 class="card-heading"><i class="fa-solid fa-route"></i> Evolution Timeline</h3>
+                        
+                        <div class="timeline-flow">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">현재 (2026)</span>
+                                    <h4>AI 융합 &amp; 실전 비즈니스 보안 혁신</h4>
+                                    <p>SafeDeal(thecheat) 중고거래 사기 통합 예방 시스템 고도화 및 LLM 활용 맞춤 교육(aitutor, aicurriculum) 활성화</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2025 - 2026</span>
+                                    <h4>스마트 서비스 및 에듀테크 확장</h4>
+                                    <p>k-seodang(인성 르네상스), aiseniar(치매 예방 헬스케어) 등 사회 밀착형 스마트 솔루션 및 모바일 가젯(meloapp, vibe) 런칭</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">~ 2025</span>
+                                    <h4>Full-Stack 웹 앱 &amp; 비즈니스 엔진 구축</h4>
+                                    <p>기초 웹 아키텍처 수립, 기업 공식 웹사이트(frs_co) 및 스마트 부동산(realestate), 디지털 마케팅 대행사 솔루션(dagency) 개발</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive GitHub Commit Visualizer -->
+        <section id="contributions" class="contributions-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-square-poll-vertical"></i> Coder's Pulse</h2>
+                    <p class="section-subtitle">깃허브 기여도를 시각화한 webizsmart의 실시간 개발 열정</p>
+                </div>
+                
+                <div class="contributions-panel glass-panel">
+                    <div class="contrib-stats-bar">
+                        <div class="c-stat">
+                            <span class="c-number">365 Days</span>
+                            <span class="c-label">활동 기간</span>
+                        </div>
+                        <div class="c-stat">
+                            <span class="c-number">2,418 Commits</span>
+                            <span class="c-label">총 기여도 (Simulated)</span>
+                        </div>
+                        <div class="c-stat">
+                            <span class="c-number">최근 업데이트</span>
+                            <span class="c-label" id="js-last-commit-date">2026-05-18 (thecheat)</span>
+                        </div>
+                    </div>
+                    
+                    <!-- The Grid Container -->
+                    <div class="grid-scroll-wrapper">
+                        <div class="github-grid" id="js-github-grid">
+                            <!-- Populated dynamically by script.js -->
+                        </div>
+                    </div>
+                    
+                    <div class="grid-legend">
+                        <span>Less</span>
+                        <div class="legend-box level-0"></div>
+                        <div class="legend-box level-1"></div>
+                        <div class="legend-box level-2"></div>
+                        <div class="legend-box level-3"></div>
+                        <div class="legend-box level-4"></div>
+                        <span>More</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Repository Hub Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-box-open"></i> Repository Hub</h2>
+                    <p class="section-subtitle">webizsmart의 40개 전체 프로젝트 아카이브 (실시간 필터링 및 상세 검색)</p>
+                </div>
+                
+                <!-- Search & Filters Panel -->
+                <div class="filter-panel glass-panel">
+                    <!-- Search Input -->
+                    <div class="search-box-wrapper">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="js-search-input" class="search-input" placeholder="프로젝트 이름이나 설명, 기술 스택으로 검색해보세요...">
+                        <button id="js-search-clear-btn" class="search-clear-btn" title="검색어 초기화"><i class="fa-solid fa-circle-xmark"></i></button>
+                    </div>
+                    
+                    <!-- Category Filters -->
+                    <div class="filter-group">
+                        <span class="filter-label">도메인 카테고리:</span>
+                        <div class="filter-chips" id="js-category-chips">
+                            <button class="chip active" data-filter="all">전체보기 (40)</button>
+                            <button class="chip" data-filter="ai">AI &amp; 교육</button>
+                            <button class="chip" data-filter="business">비즈니스 &amp; 플랫폼</button>
+                            <button class="chip" data-filter="lifestyle">라이프 &amp; 문화</button>
+                            <button class="chip" data-filter="core">핵심 기술 &amp; 실험실</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Language Filters -->
+                    <div class="filter-group">
+                        <span class="filter-label">기술 스택 (언어):</span>
+                        <div class="filter-chips-lang" id="js-language-chips">
+                            <button class="chip-lang active" data-lang="all">전체</button>
+                            <button class="chip-lang" data-lang="HTML"><span class="lang-dot html-dot"></span> HTML</button>
+                            <button class="chip-lang" data-lang="CSS"><span class="lang-dot css-dot"></span> CSS</button>
+                            <button class="chip-lang" data-lang="JavaScript"><span class="lang-dot js-dot"></span> JavaScript</button>
+                            <button class="chip-lang" data-lang="TypeScript"><span class="lang-dot ts-dot"></span> TypeScript</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Result Counter -->
+                    <div class="result-bar">
+                        <p class="result-count" id="js-result-count">총 40개의 프로젝트가 로드되었습니다.</p>
+                        <button class="reset-all-btn" id="js-reset-all"><i class="fa-solid fa-arrow-rotate-right"></i> 필터 초기화</button>
+                    </div>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="js-projects-grid">
+                    <!-- Project Cards Populated Dynamically -->
+                </div>
+                
+                <!-- Empty State -->
+                <div class="empty-state hidden" id="js-empty-state">
+                    <div class="empty-icon"><i class="fa-solid fa-folder-open"></i></div>
+                    <h3>검색 결과가 없습니다</h3>
+                    <p>다른 검색어 또는 필터 조건을 시도해보세요.</p>
+                    <button class="btn btn-primary" id="js-empty-reset-btn">모든 필터 초기화</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand-info">
+                <div class="footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-cubes"></i></span>
+                    <span class="logo-text">webiz<span>smart</span></span>
+                </div>
+                <p class="footer-desc">
+                    Web + Biz + Smart의 융합을 연구하고 일상의 가치를 높이는 스마트 솔루션을 만듭니다.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://github.com/webizsmart" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:ictact@naver.com" title="Email Contact"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-group">
+                <h5 class="footer-title">탐색</h5>
+                <ul class="footer-links">
+                    <li><a href="#hero">홈</a></li>
+                    <li><a href="#about">바이오 &amp; 스토리</a></li>
+                    <li><a href="#contributions">개발 기여도</a></li>
+                    <li><a href="#projects">프로젝트 Hub</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-group">
+                <h5 class="footer-title">핵심 프로젝트</h5>
+                <ul class="footer-links">
+                    <li><a href="https://github.com/webizsmart/thecheat" target="_blank">SafeDeal (thecheat)</a></li>
+                    <li><a href="https://github.com/webizsmart/opendid" target="_blank">OpenDID (신원인증)</a></li>
+                    <li><a href="https://github.com/webizsmart/k-seodang" target="_blank">K-Seodang (인성교육)</a></li>
+                    <li><a href="https://github.com/webizsmart/aiseniar" target="_blank">AI Seniar (실버케어)</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="copyright">&copy; 2026 webizsmart. All Rights Reserved. Designed with futuristic aesthetics.</p>
+                <button class="scroll-top-btn" id="js-scroll-top-btn" title="맨 위로"><i class="fa-solid fa-arrow-up"></i></button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Repository Modal -->
+    <div class="modal-overlay hidden" id="js-project-modal">
+        <div class="modal-card glass-panel">
+            <button class="modal-close-btn" id="js-modal-close" title="닫기"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="modal-header-area">
+                <div class="modal-category-badge" id="js-modal-category">AI &amp; 교육</div>
+                <h3 class="modal-project-title" id="js-modal-title">thecheat</h3>
+                <p class="modal-tagline" id="js-modal-tagline">중고거래 사기 예방 및 대처 통합 플랫폼</p>
+            </div>
+            
+            <div class="modal-body-area">
+                <!-- Modal Tech badges -->
+                <div class="modal-tech-badges" id="js-modal-tech">
+                    <!-- Badges injected by JS -->
+                </div>
+                
+                <!-- Description -->
+                <div class="modal-description-box">
+                    <h5 class="body-sub-title"><i class="fa-solid fa-align-left"></i> 프로젝트 상세 개요</h5>
+                    <p class="modal-description-text" id="js-modal-desc">상세 설명이 여기에 들어갑니다.</p>
+                </div>
+                
+                <!-- Expanded Info -->
+                <div class="modal-meta-grid">
+                    <div class="meta-item">
+                        <span class="meta-label">기본 언어</span>
+                        <span class="meta-value" id="js-modal-lang">HTML</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">저장소 유형</span>
+                        <span class="meta-value text-accent"><i class="fa-solid fa-earth-americas"></i> Public</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">시뮬레이션 Stars</span>
+                        <span class="meta-value" id="js-modal-stars"><i class="fa-solid fa-star"></i> 24</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">시뮬레이션 Forks</span>
+                        <span class="meta-value" id="js-modal-forks"><i class="fa-solid fa-code-fork"></i> 5</span>
+                    </div>
+                </div>
+                
+                <!-- Suggested Future Features -->
+                <div class="modal-features-box">
+                    <h5 class="body-sub-title"><i class="fa-solid fa-lightbulb"></i> 미래 제안 / 고도화 방안</h5>
+                    <ul class="features-list" id="js-modal-future-features">
+                        <!-- Bullet points injected by JS -->
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="modal-footer-area">
+                <a href="#" target="_blank" class="btn btn-primary" id="js-modal-repo-link">
+                    <i class="fa-brands fa-github"></i> GitHub 저장소로 이동
+                </a>
+                <button class="btn btn-secondary" id="js-modal-close-secondary">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
