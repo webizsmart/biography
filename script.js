@@ -643,6 +643,102 @@ const reposData = [
             "스마트 전등(Philips Hue) 스마트 홈 전구 연동 API를 통한 룸 라이팅 컬러 진동 동기화",
             "사용자가 터치 드래그로 그리는 궤적의 굵기 속도에 따른 오색 사운드 신시사이즈 파동 생성"
         ]
+    },
+    {
+        name: "actplatform",
+        displayName: "ACT Platform",
+        category: "business",
+        tech: ["TypeScript", "HTML", "CSS"],
+        primaryLang: "TypeScript",
+        desc: "역동적이고 효율적인 비즈니스 활동(Activity) 관리 및 통합 협업 워크스페이스 플랫폼입니다.",
+        stars: 45,
+        forks: 5,
+        isFeatured: false,
+        futureFeatures: [
+            "실시간 칸반 보드 및 팀원 활동 트래킹 알림 시스템 도입",
+            "협업 효율성 극대화를 위한 스마트 대시보드 및 리포트 자동 생성 기능",
+            "외부 캘린더 및 슬랙(Slack) 워크스페이스 연동 API 추가"
+        ]
+    },
+    {
+        name: "airincruit",
+        displayName: "Air Incruit",
+        category: "business",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "스마트하고 신속한 인재 채용을 위한 온라인 채용 지원 관리 및 간이 면접 평가 시스템입니다.",
+        stars: 39,
+        forks: 3,
+        isFeatured: false,
+        futureFeatures: [
+            "지원자 이력서 PDF 파일 내 주요 경력 키워드 자동 추출 파서 탑재",
+            "면접관별 실시간 동시 평가 기록 및 점수 자동 정렬 대시보드 제공",
+            "합격/불합격 알림 이메일 및 문자 자동 템플릿 발송 모듈 구현"
+        ]
+    },
+    {
+        name: "bizauto",
+        displayName: "BizAuto (bizauto)",
+        category: "business",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "비즈니스 프로세스 자동화(BPA) 및 가상 워크플로우 실행, 실시간 운영 지표 시각화 대시보드입니다.",
+        stars: 42,
+        forks: 4,
+        isFeatured: false,
+        futureFeatures: [
+            "드래그 앤 드롭 방식의 커스텀 업무 흐름(Workflow) 시각적 빌더 탑재",
+            "에러 및 예외 발생 시 실시간 모바일 비상 알림 봇 연동 시스템",
+            "자동화 효율 및 절감 리소스 월간 종합 리포트 시각화 차트 추가"
+        ]
+    },
+    {
+        name: "handprinting",
+        displayName: "HandPrinting",
+        category: "core",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "웹캠을 이용한 머신러닝 기반 실시간 손동작 인식(Gesture Recognition) 및 브라우저 드로잉 아트 캔버스 실험실입니다.",
+        stars: 68,
+        forks: 10,
+        isFeatured: false,
+        futureFeatures: [
+            "MediaPipe Hands API를 활용한 정교한 21개 관절 실시간 트래킹 모듈 고도화",
+            "공중 제스처 기반 프레젠테이션 슬라이드 제어 및 원격 마우스 컨트롤 연동",
+            "커스텀 제스처 학습 기능 추가로 사용자 정의 단축키 매핑 지원"
+        ]
+    },
+    {
+        name: "ulsan",
+        displayName: "Ulsan Local (ulsan)",
+        category: "lifestyle",
+        tech: ["HTML", "CSS"],
+        primaryLang: "HTML",
+        desc: "울산의 대표적인 관광 명소, 맛집 정보 및 스마트한 로컬 여행 동선 설계를 돕는 디지털 가이드 포털입니다.",
+        stars: 36,
+        forks: 2,
+        isFeatured: false,
+        futureFeatures: [
+            "태화강 국가정원, 간절곶 등 주요 명소별 실시간 날씨 및 혼잡도 조회 시스템",
+            "로컬 맛집 영수증 리뷰 연동을 통한 신뢰도 높은 스마트 추천 랭킹",
+            "개인 일정에 따른 여행 코스 자동 추천 및 네이버 지도 경로 연동 API"
+        ]
+    },
+    {
+        name: "vibesong",
+        displayName: "VibeSong (vibesong)",
+        category: "lifestyle",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "사용자의 현재 감정과 분위기(Vibe)에 맞춰 감성적인 음악과 시각 효과를 추천하고 재생하는 인터랙티브 웹 플레이어입니다.",
+        stars: 85,
+        forks: 18,
+        isFeatured: true,
+        futureFeatures: [
+            "Spotify 및 YouTube Music API와 실시간 연동되어 플레이리스트 다이렉트 스트리밍",
+            "음악 장르 및 비트에 반응하여 실시간으로 변화하는 Canvas 오디오 비주얼라이저 결합",
+            "사용자 감정 일기 연동으로 일주일간의 감성 테마 분석 및 개인화된 음악 처방전 제공"
+        ]
     }
 ];
 
@@ -812,7 +908,7 @@ function renderProjects() {
             const langDotClass = repo.primaryLang.toLowerCase() + "-dot";
 
             return `
-                <div class="project-card" data-index="${reposData.indexOf(repo)}" onclick="openProjectModal(${reposData.indexOf(repo)})">
+                <div class="project-card" data-index="${reposData.indexOf(repo)}" onclick="openProjectModal(${reposData.indexOf(repo)})" style="animation-delay: ${index * 0.03}s;">
                     ${featuredLabel}
                     <div class="card-top">
                         <div class="folder-icon"><i class="fa-solid fa-folder-open"></i></div>
@@ -848,7 +944,7 @@ function renderProjects() {
     }
 
     // Update Counter text
-    resultCountText.textContent = `총 40개 중 ${filteredRepos.length}개의 프로젝트가 로드되었습니다.`;
+    resultCountText.textContent = `총 46개 중 ${filteredRepos.length}개의 프로젝트가 로드되었습니다.`;
 }
 
 // Search Input Logic
@@ -1005,15 +1101,15 @@ function initializeContributionGrid() {
     const totalCells = 53 * 7;
     let gridHTML = "";
 
-    // Generate dates working backwards from current local date 2026-05-18
-    const currentDate = new Date(2026, 4, 18); // May 18, 2026
+    // Generate dates working backwards from current local date 2026-06-08
+    const currentDate = new Date(2026, 5, 8); // June 8, 2026
     
     // We will render columns logically. In GitHub grid, column 1 top-to-bottom, then column 2, etc.
     // So to make it easy in a grid layout (which goes row-by-row), we map them to dates.
     // However, to keep code simple and look absolutely identical to Github grass, we can just populate cells with levels and tooltips.
     
     // Create random but sensible patterns. Let's make weekends slightly less active,
-    // and let's add some heavy activity streaks around project completion dates (e.g. May 18 for thecheat).
+    // and let's add some heavy activity streaks around project completion dates (e.g. June 8 for vibesong).
     
     const daysData = [];
     for (let i = totalCells - 1; i >= 0; i--) {
@@ -1030,12 +1126,12 @@ function initializeContributionGrid() {
         const month = dateObj.getMonth();
         const date = dateObj.getDate();
 
-        // 1) Heavy activity around May 12 - May 18, 2026 (thecheat and opendid push period)
-        if (month === 4 && date >= 10 && date <= 18) {
+        // 1) Heavy activity around June 1 - June 8, 2026 (vibesong and actplatform push period)
+        if (month === 5 && date >= 1 && date <= 8) {
             commitCount = Math.floor(Math.random() * 8) + 3; // 3 to 10 commits
         } 
-        // 2) Moderate activity around early Feb (k-seodang launch)
-        else if (month === 1 && date >= 5 && date <= 15) {
+        // 2) Moderate activity around May 12 - May 18, 2026 (thecheat push period)
+        else if (month === 4 && date >= 12 && date <= 18) {
             commitCount = Math.floor(Math.random() * 6) + 1;
         }
         // 3) Moderate activity around March 3 - March 5 (1000cha, realestate, tagflow, kangchon etc.)
