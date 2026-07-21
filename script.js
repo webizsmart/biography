@@ -739,6 +739,198 @@ const reposData = [
             "음악 장르 및 비트에 반응하여 실시간으로 변화하는 Canvas 오디오 비주얼라이저 결합",
             "사용자 감정 일기 연동으로 일주일간의 감성 테마 분석 및 개인화된 음악 처방전 제공"
         ]
+    },
+    {
+        name: "agent-ai",
+        displayName: "Agentree Pro (agent-ai)",
+        category: "ai",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "조직의 반복 업무·사내 지식·협업 도구를 연결해 스스로 일하는 AI 에이전트를 파일럿부터 운영 정착까지 구축하는 Agentic AI 전문 파트너 플랫폼입니다.",
+        stars: 87,
+        forks: 18,
+        isFeatured: true,
+        futureFeatures: [
+            "다양한 LLM API(Gemini, Claude, GPT) 멀티 모달 통합 및 오케스트레이션 기능 지원",
+            "대시보드를 통한 부서별 AI 에이전트 업무 수행 상태 실시간 시각적 모니터링",
+            "에이전트 메모리(Vector DB) 연동을 통한 대화 맥락 유지 및 장기 기억 저장 모듈"
+        ]
+    },
+    {
+        name: "ai-omakase",
+        displayName: "AI Omakase (ai-omakase)",
+        category: "ai",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "라이브 현장에서 맞닥뜨리는 실전 문제들을 AI 기술을 기반으로 진단하고, 실시간 해결 솔루션을 맞춤 코칭하는 라이브 현장 해결형 AI 멘토링 서비스입니다.",
+        stars: 76,
+        forks: 12,
+        isFeatured: false,
+        futureFeatures: [
+            "실시간 화면 캡처 분석을 통한 상황 맞춤형 트러블슈팅 즉각 제안",
+            "분야별 전문 멘토 에이전트 풀 확장 (디자인, 개발, 기획 특화 AI 멘토)",
+            "해결된 트러블 팁을 위키 형태로 자동 아카이빙 및 소셜 공유 시스템"
+        ]
+    },
+    {
+        name: "axwear",
+        displayName: "AxWear Gadget (axwear)",
+        category: "lifestyle",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "브라우저에서 귀여운 인형의 옷, 가방, 액세서리 등을 드래그 앤 드롭으로 코디네이션하며 나만의 감성 룩을 스타일링하는 인터랙티브 옷입히기 게임입니다.",
+        stars: 62,
+        forks: 8,
+        isFeatured: false,
+        futureFeatures: [
+            "사용자가 직접 옷 패턴 및 색조를 커스텀 에디팅하는 캔버스 그리기 기능 추가",
+            "나만의 코디네이션 룩북을 저장하고 평점 투표를 진행하는 온라인 소셜 랭킹 피드",
+            "코디한 옷의 실물 상품 쇼핑몰 연동 및 구매 정보 연계 API 빌더"
+        ]
+    },
+    {
+        name: "biography",
+        displayName: "webizsmart Bio (biography)",
+        category: "core",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "웨비즈스마트(webizsmart)의 혁신적인 58가지 Web 및 AI 프로젝트 포트폴리오를 한눈에 탐색할 수 있는 프리미엄 인터랙티브 바이오그래피 플랫폼입니다.",
+        stars: 99,
+        forks: 30,
+        isFeatured: true,
+        futureFeatures: [
+            "GitHub API를 실시간으로 fetch하여 스타 수 및 포크 수를 반영하는 실시간 데이터 바인딩",
+            "3D WebGL(Three.js) 기반의 로터리형 프로젝트 갤러리 뷰 포트 모드 도입",
+            "방문자가 개발자에게 실시간 연락을 남길 수 있는 웹소켓 기반 간이 라이브 챗 위젯"
+        ]
+    },
+    {
+        name: "dcon",
+        displayName: "Digital Blueprint (dcon)",
+        category: "business",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "비즈니스 아이디어를 즉시 검증 가능한 디지털 스프린트 모델로 전환하고, AI 기반 코칭과 7일간의 시장 검증 로드맵을 제공하는 비즈니스 액셀러레이팅 플랫폼입니다.",
+        stars: 84,
+        forks: 16,
+        isFeatured: true,
+        futureFeatures: [
+            "아이디어 한 줄 입력 시 비즈니스 캔버스(Lean Canvas) 자동 완성 LLM 연동",
+            "스프린트 단계별 필수 체크리스트 가이드 및 다이어리형 성과 트래커",
+            "투자 유치를 위한 사업계획서(IR Deck) 템플릿 자동 렌더링 및 PDF 익스포터"
+        ]
+    },
+    {
+        name: "dskill",
+        displayName: "UI/UX Pro Max (dskill)",
+        category: "core",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "사용자 중심의 UI/UX 디자인 지능 모델을 시각화하고, 인터랙티브 컴포넌트의 성능 진단 및 테마별 레이아웃 모범 가이드를 제공하는 디자인 지식 대시보드입니다.",
+        stars: 71,
+        forks: 11,
+        isFeatured: false,
+        futureFeatures: [
+            "실시간 CSS 대비율(WCAG 접근성 기준) 및 렌더링 성능 검사 시뮬레이터",
+            "다양한 마우스 호버 효과 및 스크롤 트랜지션 모션 라이브러리 코드 복사 기능",
+            "사용자 반응 분석을 위한 가상 A/B 테스트 디자인 성향 진단 리포터"
+        ]
+    },
+    {
+        name: "gaja-ai",
+        displayName: "GAJA.AI Portal (gaja-ai)",
+        category: "ai",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "초보자도 쉽고 빠르게 최신 인공지능을 탐색하고 활용할 수 있도록, 카테고리별 유용한 AI 사이트 모음 및 실용적인 프롬프트 템플릿 복사를 제공하는 포털입니다.",
+        stars: 78,
+        forks: 14,
+        isFeatured: false,
+        futureFeatures: [
+            "인기 프롬프트 실시간 투표 랭킹 및 사용자 정의 프롬프트 업로드 공유 피드",
+            "원클릭 복사 후 즉시 클립보드에 적재되는 지능형 파라미터 변형 툴",
+            "새로운 AI 서비스 런칭 시 자동으로 알림을 발송하는 맞춤 푸시 뉴스레터 모델"
+        ]
+    },
+    {
+        name: "mflatform",
+        displayName: "TrustIt (mflatform)",
+        category: "business",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "사기 이력 스마트 검증, 신뢰 지수 기반의 매칭 및 분쟁 예방 거래 프로토콜을 탑재하여 스트레스를 제로로 줄여주는 차세대 중고거래 신뢰 플랫폼입니다.",
+        stars: 80,
+        forks: 15,
+        isFeatured: false,
+        futureFeatures: [
+            "판매자 신뢰 등급 산출을 위한 다차원 리뷰 감성 지수 분석 모델 적용",
+            "거래 성사 시 자동 체결되는 스마트 계약서(Smart Contract) 전자 서명 모듈",
+            "안전 결제(에스크로) 시스템 연동 및 택배 배송 트래킹 정보 원클릭 연동"
+        ]
+    },
+    {
+        name: "nbiz",
+        displayName: "AgenticFlow (nbiz)",
+        category: "business",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "단순 타이핑 업무에서 벗어나, 멀티 AI 에이전트 그룹에 역할을 부여하고 워크플로우를 실시간 오케스트레이션하여 비즈니스를 지휘하는 차세대 자동화 플랫폼입니다.",
+        stars: 85,
+        forks: 19,
+        isFeatured: true,
+        futureFeatures: [
+            "에이전트 간의 자동 피드백 루프(자율 토론 및 결과 조율) 실행 모듈 탑재",
+            "실시간 작업 흐름 시각화 드래그 앤 드롭 노드 커넥터 UI 제공",
+            "스마트 협업 툴(Slack, Notion) 연동을 통한 자동 작업 보고 및 결과 자동 포스팅"
+        ]
+    },
+    {
+        name: "newstar",
+        displayName: "NewStar Insurance (newstar)",
+        category: "business",
+        tech: ["HTML", "CSS", "JavaScript"],
+        primaryLang: "HTML",
+        desc: "인공지능 기반 맞춤형 보험 분석, 실시간 위험 보장 진단 및 라이프 스테이지별 맞춤 금융 플래닝을 지원하는 평생 금융 파트너 포털입니다.",
+        stars: 69,
+        forks: 9,
+        isFeatured: false,
+        futureFeatures: [
+            "사용자 라이프 스타일 설문 분석을 통한 즉각적인 1:1 맞춤 보장 비교 분석",
+            "가상 은퇴 자산 시뮬레이션 대화형 챗봇 상담 어시스턴트 도입",
+            "건강 상태 데이터(스마트 워크아웃) 연동 시 가입 혜택을 주는 리워드 마일리지 시스템"
+        ]
+    },
+    {
+        name: "nzip",
+        displayName: "NeighborZip (nzip)",
+        category: "lifestyle",
+        tech: ["JavaScript", "HTML", "CSS"],
+        primaryLang: "JavaScript",
+        desc: "광고나 허위 매물 피드 없이, 순수 동네 모임과 로컬 캘린더 출석체크, 투명한 회비 장부, 디파짓 노쇼 방지 번개를 지원하는 하이브리드 지역 밀착형 네트워킹 플랫폼입니다.",
+        stars: 81,
+        forks: 13,
+        isFeatured: true,
+        futureFeatures: [
+            "동네 인증 기반의 신뢰 번개 모임 자동 생성 및 오프라인 GPS 출석 확인",
+            "디파짓 송금 및 분배를 위한 핀테크 안전 정산 장부 기능 고도화",
+            "동네별 친환경 소상공인과의 협력 제안 및 골목상권 스탬프 챌린지 연동"
+        ]
+    },
+    {
+        name: "parm",
+        displayName: "Parameter Lab (parm)",
+        category: "core",
+        tech: ["HTML", "CSS"],
+        primaryLang: "HTML",
+        desc: "다양한 디바이스 및 스마트 시스템에 활용되는 고도화된 설정값(Parameter)과 환경 변수들을 가변적으로 테스트하고 조율할 수 있는 설정 실험실입니다.",
+        stars: 55,
+        forks: 6,
+        isFeatured: false,
+        futureFeatures: [
+            "실시간 JSON 환경 설정 세트 익스포트 및 다중 가상 설정 프로필 스위치",
+            "다양한 물리 엔진 및 프롬프트 가중치 파라미터 간의 상관 관계 시각적 3D 차트화",
+            "공동 설정을 조율하기 위한 멀티플레이어 환경 가상 동기화 모듈 프로토타입"
+        ]
     }
 ];
 
@@ -944,7 +1136,7 @@ function renderProjects() {
     }
 
     // Update Counter text
-    resultCountText.textContent = `총 46개 중 ${filteredRepos.length}개의 프로젝트가 로드되었습니다.`;
+    resultCountText.textContent = `총 58개 중 ${filteredRepos.length}개의 프로젝트가 로드되었습니다.`;
 }
 
 // Search Input Logic
